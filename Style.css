@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  'Cairo', sans-serif;
+}
+a{text-decoration: none; color: white;}
+a:hover{color: #D4AF37;text-shadow: 0 0 10px rgba(255,255,255,0.5);}
+header{ color: white; 
+    background-color: #0B3D2E; 
+    width: 100%; height: 100px; display: flex;justify-content: space-between; padding: 0 35px;align-items: center;}
+header nav{ text-align: left; padding-right: 1000px; display: inline; }
+header nav a{padding: 10px; font-size: 20px;  color: white;text-decoration: none; }
+header nav a:hover{color: #D4AF37;text-shadow: 0 0 10px rgba(255,255,255,0.5);}
+
+header p {font-size: 20px; width: 400px;}
+header button,#darkBtn{background-color: #002B14;color: white; border-style:none ; font-size: 15px; padding: 10px;border-radius: 10px; width: 100px;}
+header button:hover,#darkBtn:hover{color: #D4AF37;}
+
+
+
+footer{background-color: #0B3D2E; height: 70px;  font-size: 20px; }
+blockquote{text-align: center;padding-top: 20px;color: white;}
+
+#welcome{background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),url("welcome.png"); margin: 0; 
+    background-repeat: no-repeat; color: white; text-align: right;
+    background-position: center top;
+    background-size: 100% auto;
+    width: 100%; padding:140px 80px; height: 650px;
+    height: 550px; 
+    
+    }
+#welcome h1 {font-size: 40px;text-shadow: 2px 2px 10px rgba(0,0,0,0.7);}
+#welcome p{ font-size: 20px; padding: 10px 20px;}
+.container{display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; padding: 20px;}
+
+.box{background-color:antiquewhite; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 10px;}
+.box:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+
+body{text-align: right; margin: 0; }
+
+.dark main{background-color: #121212; color: white;}
+
+.dark .box,.dark .container,.dark #details_box {background-color: #292929;color: white;}
+.dark #small-box{background-color: #6b6969;color: white;}
+.dark .boxR ,.dark #login #logbox{background-color: #292929;color: white;}
+.dark p{color: white;}
+.dark .boxR p{color: white;}
+.dark .boxR #loc{background-color:#6b6969;}
+.dark input,.dark #add-box input,.dark #add-box textarea, .dark #add-box img{background-color:#6b6969; color: white;}
+.dark #add-box{background-color:#585757; color: white;}
+
+
+#login  {display: flex; justify-content: center;align-items: center;height: 83vh;}
+#logbox{ background-color:white; padding: 0px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 10px;width:400px;height: 250px; }
+#logbox:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+#logbox .login-title{background: linear-gradient(to right, #0B3D2E, #14532D);; font-size: 22px;color: white;padding: 20px;border-radius:10px 10px 0px 0px; font-weight: bold;margin-bottom: 9px;}
+#logbox label{padding:10px 20px 10px 20px; font-weight: bold;font-size: 18px;}
+#logbox input{width:80% ;margin:9px 20px; height: 25px; border-radius: 10px; border-color: rgb(175, 175, 174);}
+#logbox button{background-color: #0B3D2E;border-radius: 10px; height: 30px;width: 50px;color:white;margin-right: 20px;}
+#return{text-align: left; margin-right: 100px;}
+
+#logbox #error{
+    font-size:15px;
+
+    color:#DC3545;
+
+    background-color:white;
+
+    border-radius:0 0 10px 10px ;
+    padding-bottom: 10px;
+    
+
+   
+
+    text-align:center;
+}
+
+#table{overflow: auto;
+       box-shadow: 4px 4px 8px rgba(0,0,0,0.1);  margin: 20px;width: 100%;border-radius: 10px;}
+       #table:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+#table td{padding: 10px; text-align: center;border: 1px solid rgb(12, 12, 12); overflow: auto;max-height:100px ;max-width: 250px;  word-wrap:break-word;}
+#table th{padding: 10px ; text-align: center;background-color: gray;}
+#table table{ border-collapse:collapse;width: 100%; table-layout: fixed;}
+
+#add-box{height:750px ;width: 85%; overflow: auto; box-shadow: 4px 4px 8px rgba(0,0,0,0.1); padding:20px; border-radius: 10px;background-color: rgb(243, 240, 238); }
+#add-box:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+
+#add-box label{font-size: 18px; font-weight: bold;display: block;padding-top: 10px;}
+#add-box input ,#add-box textarea{ width:90% ; height: 35px; border-radius: 10px; border-color:rgb(221, 218, 217) ; text-align: right; font-size: 15px; color: rgb(0, 0, 0); background-color: white; border:1px solid rgb(221,218,217);padding: 10px;}
+#add-box textarea{height: 55px;}
+#add-box button{width: 90%; text-align: center; background-color: #0B3D2E; color: white; border-radius: 10px; height: 35px;}
+#update{height:750px ;width: 85%; overflow:hidden; box-shadow: 4px 4px 8px rgba(0,0,0,0.1); padding:20px; border-radius: 10px;background-color: rgb(243, 240, 238);}
+#current{background-color:rgb(243, 240, 238);display: grid; grid-template-columns: 1fr 1fr; width: 100%; height: 500px;}
+#all {height: 100% ;width: 100%; display: grid; grid-template-columns: 1fr 1fr;}
+#update img{ border-radius: 20px; width: 50%; height: 100px; object-fit: contain;}
+.dark #update,.dark #current{background-color:#585757; color: white;}
+
+#all #del{background-color: #8B0000 ; height: 25px; width: 70px;margin-right: 30px; border-radius: 5px;color: white;}
+#all #stay{background-color: #14532D;height: 25px; width: 150px; border-radius: 5px; color: white;}
+#all section,#all p,#all h1,#all h2, #all h3,#all img{padding: 6px;}
+#add-box input[type="file"]{
+    width:90%;
+    text-align: right;
+    padding:5px;
+
+    border-radius:10px;
+
+    background-color:white;
+
+    border:1px solid rgb(221,218,217);
+    direction: rtl;
+}
+#add-box select{width: 110px; text-align: right; border-radius: 10px; height: 20px; }
+.del{background-color: #DC3545; color: white; width:55px ;height: 30px; border-radius: 10px;}
+.edit{background-color: #14532D; color: white; width: 55px;height: 30px; border-radius: 10px;}
+
+.des{  max-height:100px;
+    overflow:auto;
+    word-wrap:break-word;}
+
+    .boxR img{
+    width:100%;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:10px 10px 0 0;
+    background-position:  top;
+}
+
+.boxR h2{
+    margin:10px;
+
+    font-size:22px;
+}
+
+
+.boxR p{
+    
+    margin:10px;
+    text-align: right;
+    color:#555;
+    overflow: auto;
+    max-width: 100%;
+    
+    
+}
+.boxR{word-wrap:break-word; overflow: auto; border-radius: 10px;box-shadow: 4px 4px 8px rgba(0,0,0,0.1); background-color: #faf8f8; max-height: 350px;}
+.boxR:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+.containerR{display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; padding: 20px 100px;}
+
+.boxR #loc{width: 30%; display: inline; margin-right:  7px; border-radius: 5px;background-color: rgb(213, 213, 236);}
+.card-link{text-decoration:none;color:inherit;display:block;}
+
+#direction{margin-left: 50%; display:flex; height: 30px; width: 200px; border-radius: 10px; border-style: none; text-align: right; background-color: rgb(221, 221, 221);}
+
+#search{width: 200px;height: 30px; border-radius: 10px; border-style: none; text-align: right; background-color: rgb(221, 221, 221);display: flex; margin-left: 340px;margin-top: 10px;}
+
+#searchBox{
+    display:flex;
+
+    flex-direction:row;
+
+    align-items:flex-end;
+
+    gap:10px;
+}
+
+#details_box{height:800px ;width: 70%; overflow: auto; box-shadow: 4px 4px 8px rgba(0,0,0,0.1); padding:0px; border-radius: 10px;background-color: rgb(243, 240, 238); }
+#details_box:hover{box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+#details_box image{ border-radius: 10px 10px 0 0; object-fit:cover;}
+#details_box p{font-size: 18px;font-weight: normal; padding-right: 10px; padding-left: 10px;}
+#details_box h2{font-size: 24px;padding: 10px;}
+#details_box h1{padding: 10px;}
+#details_box ul{padding: 10px; text-align: right; list-style-position:inside; direction:rtl;}
+
+#details_box li{font-size: 18px; }
+
+#small-box{width: 98%;height: auto; background-color:rgb(213, 213, 236);border-radius: 10px; margin-left: 10px;}
+
+.boxi {padding:0}
+.boxi img{border-radius: 10px;height: 100%;width: 100%;}
+
+#back{ height: 35px; width: 100px;background-color: #002B14; text-align: center; padding-top: 10px; border-radius: 10px; margin-right: 1100px; }
+
+#add{height: 35px; width: 100px;background-color: #002B14; text-align: center;  border-radius: 10px; color: white; margin-top: 5px;}
+
+.dark input::placeholder{color:white}
+
+.dark #error{background-color:#6b6969 ;}
